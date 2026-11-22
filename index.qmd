@@ -30,11 +30,13 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 **discussion:** Students are encouraged to post discussion on the GitHub [issue page](https://github.com/Wenlab/Computation-Neuro-Course/issues).
 
 <ul class="announcements" id="announcements">
-<li><span class="date">Oct 15, 2026</span> Recitation: Sat 10/17, time 6(6,7), room 2307.</li>
+<li><span class="date">Nov 24, 2026</span> Invited Lecture by Dr. Yusi Chen<br>
+Institute of Neuroscience, Chinese Academy of Sciences</li>
 </ul>
 <details class="announcements-fold">
 <summary>View older announcements</summary>
 <ul class="announcements">
+<li><span class="date">Oct 15, 2026</span> Recitation: Sat 10/17, time 6(6,7), room 2307.</li>
 <li><span class="date">Sep 23, 2026</span> Recitation: time 2pm room 2307.</li>
 <li><span class="date">Sep 4, 2026</span> Syllabus updated.</li>
 <li><span class="date">Aug 29, 2026</span> Welcome! Course homepage is live.</li>
@@ -70,10 +72,10 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 <tr class="recitation-row"><td></td><td style="text-align: center;">Sat<br>10/17</td><td>Recitation: time 6(6,7) room 2307</td><td><a href="readings/AReview.pdf">Review</a> <a href="readings/BF.pdf">B-P Model</a> <a href="readings/MADE.pdf">MADE</a></td><td><a href="slides/Rec_1.pdf">Rec 1</a></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W8</td><td style="text-align: center;">Tue<br>10/20</td><td>Recurrent neural network IV: dynamical mean-field theory</td><td></td><td></td><td><a href="notes/Lecture-6.pdf">Lec 4.4</a></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W9</td><td style="text-align: center;">Tue<br>10/27</td><td>Recurrent neural network V: low-rank network</td><td></td><td></td><td><a href="notes/Lecture7.pdf">Lec 4.5</a></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W10</td><td style="text-align: center;">Tue<br>11/3</td><td>Population Geometry Dimensionality</td><td></td><td><a href="slides/The-Geometry-Dimensionality-of-Population-Activity.pdf">Population Geometry</a></td><td></td><td><a href="homework/Homework3.pdf">Problem Set 3</a> <span class="due">due 11.10</span></td></tr>
-<tr class="week-odd"><td rowspan="1" style="text-align: center;">W11</td><td style="text-align: center;">Tue<br>11/10</td><td>Demixed Neural Activity</td><td></td><td><a href="slides/demixed-neural-activity.pdf">dPCA & Communication Subspace</a></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W12</td><td style="text-align: center;">Tue<br>11/17</td><td></td><td></td><td></td><td></td><td style="text-align: center;"></td></tr>
-<tr class="week-odd"><td rowspan="1" style="text-align: center;">W13</td><td style="text-align: center;">Tue<br>11/24</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W10</td><td style="text-align: center;">Tue<br>11/3</td><td>Population geometry dimensionality</td><td></td><td><a href="slides/The-Geometry-Dimensionality-of-Population-Activity.pdf">Population Geometry</a></td><td></td><td><a href="homework/Homework3.pdf">Problem Set 3</a> <span class="due">due 11.10</span></td></tr>
+<tr class="week-odd"><td rowspan="1" style="text-align: center;">W11</td><td style="text-align: center;">Tue<br>11/10</td><td>Demixed neural activity</td><td></td><td><a href="slides/demixed-neural-activity.pdf">dPCA & Communication Subspace</a></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W12</td><td style="text-align: center;">Tue<br>11/17</td><td>The efficient coding principle</td><td></td><td></td><td><a href="notes/Lecture5.pdf">Lec 5</a></td><td></td></tr>
+<tr class="week-odd"><td rowspan="1" style="text-align: center;">W13</td><td style="text-align: center;">Tue<br>11/24</td><td>Invited lecture; the neural code</td><td></td><td><a href="slides/The_Neural_Code.pdf">The Neural Code</a></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W14</td><td style="text-align: center;">Tue<br>12/1</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W15</td><td style="text-align: center;">Tue<br>12/8</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W16</td><td style="text-align: center;">Tue<br>12/15</td><td></td><td></td><td></td><td></td><td></td></tr>
