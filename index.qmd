@@ -8,12 +8,15 @@ title: "Computational Neuroscience"
 <p>BIO4502e.01, University of Science and Technology of China (Fall 2026)</p>
 <p><b>time</b>: 2(3,4), Week 1-18 </p>
 <p><b>location</b>: Room 2307 </p>
-<p><b>instructor</b>: Prof. Quan Wen
+<p><b>instructor</b>: Prof. Quan Wen</p>
 <p><b>TA</b>: Qilin Zhang<br>(office hours: Sat 7-8pm &amp; by appt, LSB 205, West Campus)</p>
+
 </div>
 <div class="header-img">
 <img src="images/4_designs.png" height="192" alt="four designs">
+
 </div>
+
 </div>
 
 **prerequisites:** High school knowledge of neuroscience. A good working knowledge of multivariable calculus,
@@ -44,7 +47,10 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 
 <div class="schedule-title" id="schedule">Lecture Schedule</div>
 
+```{=html}
 <div class="table-responsive">
+```
+
 <table class="table">
 <colgroup>
 <col style="width: 5%;">
@@ -73,15 +79,18 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W9</td><td style="text-align: center;">Tue<br>10/27</td><td>Recurrent neural network V: low-rank network</td><td></td><td></td><td><a href="notes/Lecture7.pdf">Lec 4.5</a></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W10</td><td style="text-align: center;">Tue<br>11/3</td><td>Population geometry dimensionality</td><td></td><td><a href="slides/The-Geometry-Dimensionality-of-Population-Activity.pdf">Population Geometry</a></td><td></td><td><a href="homework/Homework3.pdf">Problem Set 3</a> <span class="due">due 11.10</span></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W11</td><td style="text-align: center;">Tue<br>11/10</td><td>Demixed neural activity</td><td></td><td><a href="slides/demixed-neural-activity.pdf">dPCA & Communication Subspace</a></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W12</td><td style="text-align: center;">Tue<br>11/17</td><td>The efficient coding principle I: concepts in the information theory</td><td></td><td><a href="slides/The_Neural_Code.pdf">The Neural Code</a></td><td><a href="notes/Lecture5.pdf">Lec 5</a></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W12</td><td style="text-align: center;">Tue<br>11/17</td><td>The efficient coding principle I: concepts in the information theory</td><td></td><td><a href="slides/The_%20Neural_Code.pdf">The Neural Code</a></td><td><a href="notes/Lecture5.pdf">Lec 5</a></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W13</td><td style="text-align: center;">Tue<br>11/24</td><td>Invited lecture: dimensionality reduction in artificial and biological networks</td><td></td><td></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W14</td><td style="text-align: center;">Tue<br>12/1</td><td>The efficient coding principle II: systems under noise</td><td></td><td></td><td></td><td></td></tr>
-<tr class="week-odd"><td rowspan="1" style="text-align: center;">W15</td><td style="text-align: center;">Tue<br>12/8</td><td>The biological learning rules I & II</td><td></td><td><a href="slides/Biological-learning-rule.pdf">The Biological Learning Rule</a></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W16</td><td style="text-align: center;">Tue<br>12/15</td><td>Reinforcement learning in neuroscience</td><td></td><td></td><td></td><td></td></tr>
+<tr class="week-odd"><td rowspan="1" style="text-align: center;">W15</td><td style="text-align: center;">Tue<br>12/8</td><td>Biological learning rules I: synaptic plasticity</td><td></td><td><a href="slides/Biological-learning-rule-I.pdf">Synaptic Plasticity</a></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W16</td><td style="text-align: center;">Tue<br>12/15</td><td>Biological learning rules II: reinforcement learning</td><td></td><td><a href="slides/Biological-learning-rule-II.pdf">Reinforcement Learning</a></td><td></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W17</td><td style="text-align: center;">Tue<br>12/22</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td></td><td></a></td><td></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
+
+```{=html}
 </div>
+```
 
 <div class="pagefoot">page maintained by <a href="https://github.com/Zenobiaql">Qilin Zhang</a> <!-- TODO: 维护人 --></div>
