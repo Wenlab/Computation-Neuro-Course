@@ -84,8 +84,9 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W14</td><td style="text-align: center;">Tue<br>12/1</td><td>The efficient coding principle II: systems under noise</td><td></td><td></td><td></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W15</td><td style="text-align: center;">Tue<br>12/8</td><td>Biological learning rules I: synaptic plasticity</td><td></td><td><a href="slides/Biological-learning-rule-I.pdf">Synaptic Plasticity</a></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W16</td><td style="text-align: center;">Tue<br>12/15</td><td>Biological learning rules II: reinforcement learning</td><td></td><td><a href="slides/Biological-learning-rule-II.pdf">Reinforcement Learning</a></td><td></td><td></td></tr>
-<tr class="week-odd"><td rowspan="1" style="text-align: center;">W17</td><td style="text-align: center;">Tue<br>12/22</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="week-odd"><td rowspan="1" style="text-align: center;">W17</td><td style="text-align: center;">Tue<br>12/22</td><td>Organizing behaviors across timescales</td><td></td><td><a href="slides/Motor-control.pdf">Motor Control</a></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td>Invited lecture</td><td></td><td></td><td></td><td></td></tr>
+<tr class="recitation-row"><td></td><td style="text-align: center;">Thu<br>12/31</td><td>Final project presentation</td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
 
