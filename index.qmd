@@ -33,11 +33,12 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 **discussion:** Students are encouraged to post discussion on the GitHub [issue page](https://github.com/Wenlab/Computation-Neuro-Course/issues).
 
 <ul class="announcements" id="announcements">
-<li><span class="date">Nov 24, 2026</span> <span>Invited Lecture by <a href="https://yschen13.github.io/">Dr. Yusi Chen</a>, Institute of Neuroscience, Chinese Academy of Sciences.</span></li>
+<li><span class="date">Dec 29, 2026</span> <span>Invited Lecture by <a href="https://scholar.google.com/citations?hl=en&amp;user=xqyVtj0AAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Dr. Yu Hu</a>, Institute of Neuroscience, Chinese Academy of Sciences.</span></li>
 </ul>
 <details class="announcements-fold">
 <summary>View older announcements</summary>
 <ul class="announcements">
+<li><span class="date">Nov 24, 2026</span> <span>Invited Lecture by <a href="https://yschen13.github.io/">Dr. Yusi Chen</a>, Institute of Neuroscience, Chinese Academy of Sciences.</span></li>
 <li><span class="date">Oct 15, 2026</span> Recitation: Sat 10/17, time 6(6,7), room 2307.</li>
 <li><span class="date">Sep 23, 2026</span> Recitation: time 2pm room 2307.</li>
 <li><span class="date">Sep 4, 2026</span> Syllabus updated.</li>
