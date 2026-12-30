@@ -255,6 +255,65 @@ blockquote {
   margin: 0.8rem 0 0;
 }
 
+.project-notice {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem 1rem;
+  margin: 1.5rem 0;
+  background-color: #fff;
+  border: 1px solid #b0c4de;
+  border-radius: 12px;
+  scroll-margin-top: 6rem;
+}
+
+.project-date {
+  color: #586b7d;
+  padding-top: 0.1rem;
+}
+
+.project-date time:first-child {
+  display: block;
+  font-weight: 600;
+  color: #0072c1;
+}
+
+.project-copy {
+  border-left: 1px solid #dbe6f0;
+  padding-left: 1.25rem;
+}
+
+.project-copy h2 {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.3rem;
+  color: inherit;
+}
+
+.project-copy p {
+  margin: 0.4rem 0;
+}
+
+@media (max-width: 575.98px) {
+  .project-notice {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+
+  .project-date time:first-child {
+    display: inline;
+    margin-right: 0.4rem;
+  }
+
+  .project-copy {
+    border: 0;
+    padding: 0;
+  }
+}
+
 #quarto-content {
   max-width: 1140px;
   margin: 0 auto;
