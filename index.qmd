@@ -46,6 +46,20 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 </ul>
 </details>
 
+```{=html}
+<div class="project-notice" id="final-project" role="region" aria-labelledby="project-title">
+  <div class="project-date">
+    <time datetime="2026-12-31">Dec 31, 2026</time> Thursday<br>
+    <time datetime="16:00">4:00</time>&#8239;~&#8239;<time datetime="19:00">7:00 pm</time>
+  </div>
+  <div class="project-copy">
+    <h2 id="project-title">Final project presentations</h2>
+    <p>Join us for the last class of the semester to hear your classmates present their projects and discuss their findings.</p>
+    <a href="mailto:zhangqilin8879@mail.ustc.edu.cn?subject=Final%20project%20presentations">Email the TA with questions</a>
+  </div>
+</div>
+```
+
 <div class="schedule-title" id="schedule">Lecture Schedule</div>
 
 ```{=html}
@@ -86,7 +100,7 @@ probability theory, linear algebra and differential equations. Familiarity of a 
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W15</td><td style="text-align: center;">Tue<br>12/8</td><td>Biological learning rules I: synaptic plasticity</td><td></td><td><a href="slides/Biological-learning-rule-I.pdf">Synaptic Plasticity</a></td><td></td><td></td></tr>
 <tr class="week-even"><td rowspan="1" style="text-align: center;">W16</td><td style="text-align: center;">Tue<br>12/15</td><td>Biological learning rules II: reinforcement learning</td><td></td><td><a href="slides/Biological-learning-rule-II.pdf">Reinforcement Learning</a></td><td></td><td></td></tr>
 <tr class="week-odd"><td rowspan="1" style="text-align: center;">W17</td><td style="text-align: center;">Tue<br>12/22</td><td>Organizing behaviors across timescales</td><td></td><td><a href="slides/Motor-control.pdf">Motor Control</a></td><td></td><td></td></tr>
-<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td>Invited lecture</td><td></td><td></td><td></td><td></td></tr>
+<tr class="week-even"><td rowspan="1" style="text-align: center;">W18</td><td style="text-align: center;">Tue<br>12/29</td><td>Invited lecture: from neural connectivity to dynamics and memory</td><td></td><td></td><td></td><td></td></tr>
 <tr class="recitation-row"><td></td><td style="text-align: center;">Thu<br>12/31</td><td>Final project presentation</td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
